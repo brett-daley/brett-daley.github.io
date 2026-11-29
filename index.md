@@ -32,7 +32,7 @@ Doing this in an objective, principled way is key to unlocking real performance 
 A shortcoming of today’s AI systems is that expert knowledge must invariably be supplied, which creates a scaling bottleneck.
 General AI ought to be able to determine what is true from its own observations and incorporate new knowledge without destroying its memories, just as humans and animals do effortlessly.
 This capability touches on deep questions in epistemology, psychology, and neuroscience that remain underexplored in machine learning.
-Achieving it will likely require rethinking the foundations of modern learning algorithms, but the payoff would be enormous.
+Achieving it will require rethinking the foundations of modern learning algorithms, but the payoff will be enormous.
 
 ## Selected Awards
 
