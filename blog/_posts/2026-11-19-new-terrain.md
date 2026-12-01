@@ -63,6 +63,6 @@ Some potential topics:
 Of course, the most important thing to me is writing content that people find useful.
 If you have requests, I would love to hear them!
 I can't promise anything, but I am happy to take suggestions into consideration.
-Message me on [LinkedIn](https://www.linkedin.com/in/brettdaley/) or send me an [email](mailto:brett@brettdaley.ai).
+Message me on [X](https://x.com/BrettDaleyAI) or [LinkedIn](https://www.linkedin.com/in/brettdaley/), or send me an [email](mailto:brett@brettdaley.ai).
 
 [^1]: Elaborating on what I mean by "real" AI could be an interesting future post.
