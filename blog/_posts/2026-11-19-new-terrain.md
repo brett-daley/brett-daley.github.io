@@ -29,7 +29,7 @@ there are infinitely many hidden frontiers lost to time and ignorance.
 During my PhD, I was amazed to discover fundamental ideas in reinforcement learning from the '80s and '90s that stood unexamined, untested, or unchallenged.
 Science only meaningfully advances when people are bold enough to forge ahead into the unknown, but the unknown is not necessarily a single point in time or space.
 
-I recall the concluding paragraph of [my PhD thesis](https://ualberta.scholaris.ca/items/58a15b02-cd2c-40a7-a479-172d79d01b61):
+I recall the concluding paragraph of [my PhD thesis](https://doi.org/10.7939/83523):
 
 > ... [I]t is important not to get stuck in old ways of thinking.
 > Machine learning is a fast-moving field;
