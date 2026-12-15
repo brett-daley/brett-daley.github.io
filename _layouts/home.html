@@ -19,15 +19,16 @@ layout: default
       {%- for post in site.posts -%}
       <li>
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
         <h2>
           <a class="post-link" href="{{ post.url | relative_url }}">
             {{ post.title | replace: "<", "&lt;" | replace: ">", "&gt;" | smartify }}
           </a>
         </h2>
-        {%- if site.show_excerpts -%}
-          {{ post.excerpt }}
+        {%- assign description = post.description | strip -%}
+        {%- if description != "" -%}
+          <p><em>{{ description | replace: "<", "&lt;" | replace: ">", "&gt;" | smartify }}</em></p>
         {%- endif -%}
+        <p class="post-meta">{{ post.date | date: date_format }}</p>
       </li>
       {%- endfor -%}
     </ul>

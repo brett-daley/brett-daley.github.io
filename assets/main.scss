@@ -32,6 +32,11 @@ $grey-color-dark: #424242;
   border-bottom: 1px solid $grey-color-light;
 }
 
+.post-list h2,
+.post-list p {
+  margin-bottom: 0;
+}
+
 .post-header hr {
   border: 0;
   border-top: 1px solid $grey-color-light;
