@@ -16,6 +16,12 @@ $grey-color-dark: #424242;
   margin: 0 0 20px 20px;
   border-radius: 50%;
   object-fit: cover;
+
+  @include media-query($on-palm) {
+    float: none;
+    display: block;
+    margin: 0 auto $spacing-unit;
+  }
 }
 
 .copyright {
@@ -58,8 +64,6 @@ $grey-color-dark: #424242;
 }
 
 .latest-post {
-  // Stops the rule at the floated portrait instead of running under it.
-  overflow: hidden;
   padding-bottom: $spacing-unit / 2;
   border-bottom: 1px solid $grey-color-light;
 }
