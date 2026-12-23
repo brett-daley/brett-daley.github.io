@@ -10,6 +10,9 @@ layout: default
 [![X]({{ '/assets/images/badges/x.svg' | relative_url }})](https://x.com/BrettDaleyAI)
 [![Email]({{ '/assets/images/badges/email.svg' | relative_url }})](mailto:brett@brettdaley.ai)
 
+<!-- HTML, not Markdown, so Markdown characters in a post title render literally. -->
+<p class="latest-post">:memo: Latest post on <a href="{{ '/blog/' | relative_url }}"><strong>Brett’s Blog</strong></a>: <a class="latest-post-title" href="{{ site.posts.first.url | relative_url }}">{{ site.posts.first.title | replace: "<", "&lt;" | replace: ">", "&gt;" | smartify }}</a></p>
+
 I am a research scientist at Meta.
 I work on **LLM evaluation**, **agents**, and **reinforcement learning**.
 

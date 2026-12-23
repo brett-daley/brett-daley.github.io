@@ -56,3 +56,14 @@ $grey-color-dark: #424242;
 .nowrap {
   white-space: nowrap;
 }
+
+.latest-post {
+  // Stops the rule at the floated portrait instead of running under it.
+  overflow: hidden;
+  padding-bottom: $spacing-unit / 2;
+  border-bottom: 1px solid $grey-color-light;
+}
+
+.latest-post-title {
+  display: inline-block;
+}
