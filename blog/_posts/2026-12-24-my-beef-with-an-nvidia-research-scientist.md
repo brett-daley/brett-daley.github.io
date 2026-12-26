@@ -1,6 +1,8 @@
 ---
 title: My Beef with an Nvidia Research Scientist
 description: Don't post your preprint online if you aren't ready to discuss it.
+bibtex_key: daley2026beef
+bibtex_title: My Beef with an {Nvidia} Research Scientist
 ---
 
 On December 17, I got into a public spat on X with Jian Hu, a research scientist at Nvidia.

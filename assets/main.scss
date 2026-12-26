@@ -58,10 +58,17 @@ $grey-color-dark: #424242;
   white-space: nowrap;
 }
 
-.post-content .footnotes {
+.post-content .footnotes,
+.post-citation {
   border-top: 1px solid $grey-color-light;
   margin-top: $spacing-unit;
   padding-top: $spacing-unit;
+}
+
+// One click selects the whole entry.
+.post-citation code {
+  -webkit-user-select: all;
+  user-select: all;
 }
 
 .nowrap {

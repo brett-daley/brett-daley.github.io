@@ -45,6 +45,23 @@ layout: default
     {{ content }}
   </div>
 
+  {%- if page.bibtex_key %}
+  {%- comment %} Braces are added in assigns because Liquid misreads a literal brace beside an output tag. {% endcomment %}
+  {%- assign bibtex_title = page.bibtex_title | default: page.title | prepend: "{" | append: "}" %}
+  {%- assign bibtex_year = page.date | date: "%Y" | prepend: "{" | append: "}" %}
+  {%- assign bibtex_note = page.url | absolute_url | prepend: "{\url{" | append: "}}" %}
+  <section class="post-citation">
+    <h2 id="cite-this-post">Cite This Post</h2>
+    <pre><code>@misc{ {{- page.bibtex_key -}} ,
+  title={{ bibtex_title | escape }},
+  author={Daley, Brett},
+  howpublished={Brett's Blog},
+  year={{ bibtex_year }},
+  note={{ bibtex_note | escape }}
+}</code></pre>
+  </section>
+  {%- endif %}
+
   {%- if site.disqus.shortname -%}
     {%- include disqus_comments.html -%}
   {%- endif -%}

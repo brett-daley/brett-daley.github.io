@@ -1,6 +1,7 @@
 ---
 title: New Terrain
 description: I figured it's about time I start an inevitably neglected research blog. Hello world!
+bibtex_key: daley2026new
 ---
 
 I resisted this for a long time.

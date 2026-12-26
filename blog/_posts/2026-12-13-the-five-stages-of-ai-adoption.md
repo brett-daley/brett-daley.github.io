@@ -1,6 +1,8 @@
 ---
 title: The Five Stages of AI Adoption
 description: Denial, Distrust, Micromanagement, Acceptance, Symbiosis.
+bibtex_key: daley2026five
+bibtex_title: The Five Stages of {AI} Adoption
 ---
 
 Based on unscientific empirical evidence, I hypothesize there to be five stages of AI adoption:
